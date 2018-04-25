@@ -16,7 +16,7 @@
 # Mardi
 
 ### Matin
-* comment fonctionne un ordinateur ?
+* Comment fonctionne un ordinateur ?
 * Le langage binaire
 
 ### Après-midi
