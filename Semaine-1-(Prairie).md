@@ -1,4 +1,5 @@
-# Lundi
+
+# Mardi
 
 ### Matin
 * Installation
@@ -11,9 +12,7 @@
 * Présentation de la formation / Titre pro
 * Règlement des problèmes administratifs
 
-######
-
-# Mardi
+# Mercredi
 
 ### Matin
 * Comment fonctionne un ordinateur ?
@@ -22,22 +21,17 @@
 ### Après-midi
 * Création d'un algorithme : Recette des crêpes
 
-# Mercredi
+######
+# Jeudi
 
 ### Matin
-
+* Installation des ordinateurs 
+* Installation de environnement de développement
 
 ### Après-midi
 
 * Exercices bash 
 
-######
-# Jeudi
-
-### Matin
-
-
-### Après-midi
 
 
 
