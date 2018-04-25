@@ -16,11 +16,11 @@
 # Mardi
 
 ### Matin
-
-
+* comment fonctionne un ordinateur ?
+* Le langage binaire
 
 ### Après-midi
-
+* Création d'un algorithme : Recette des crêpes
 
 # Mercredi
 
