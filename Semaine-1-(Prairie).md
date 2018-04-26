@@ -30,17 +30,17 @@
 * [Logique : Enigme d'Einstein (résolution par groupes)](https://www.irif.fr/~eleph/Autre/maisons.pdf)
 
 ### Après-midi
-* Installation des ordinateurs 
-* Installation de environnement de développement
-* Exercices bash 
 
-
-
+* Html / css : maquette
 
 ######
 # Vendredi
 
 ### Matin
 
+* Installation linux  
+* Installation de environnement de développement
 
 ### Après-midi
+
+* Exercices bash 
