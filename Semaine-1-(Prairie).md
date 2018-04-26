@@ -20,16 +20,17 @@
 
 ### Après-midi
 * Création d'un algorithme : Recette des crêpes
+* Présentations des algorithmes "Recette des crêpes"
 
 ######
 # Jeudi
 
 ### Matin
+* Présentations des algorithmes "Recette des crêpes"(suite)
+* [Logique : Enigme d'Einstein (résolution par groupe)](
+### Après-midi
 * Installation des ordinateurs 
 * Installation de environnement de développement
-
-### Après-midi
-
 * Exercices bash 
 
 
