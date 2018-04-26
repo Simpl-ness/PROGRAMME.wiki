@@ -27,7 +27,8 @@
 
 ### Matin
 * Présentations des algorithmes "Recette des crêpes"(suite)
-* [Logique : Enigme d'Einstein (résolution par groupe)](
+* [Logique : Enigme d'Einstein (résolution par groupes)](https://www.irif.fr/~eleph/Autre/maisons.pdf)
+
 ### Après-midi
 * Installation des ordinateurs 
 * Installation de environnement de développement
