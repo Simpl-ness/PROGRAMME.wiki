@@ -3,10 +3,11 @@
 * [Ordinateur tout un programme - C'est pas sorcier](https://www.youtube.com/watch?v=c96KP5jZVYk)
 
 # HTML
-* [Les bases](https://speakerdeck.com/amenophis1er/css3)
-* [Le SEO](http://blog.kaliop.com/blog/2016/08/29/seo-referencement-naturel/)
+* [Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_HTML)
 * [Valider son Html (W3C)](https://validator.w3.org/#validate_by_input)
 * [HTML5 Le Mega Memento (balises, attributs js, mobile, canvas, navigateurs) ](https://cdn-images-1.medium.com/max/2000/1*jqLVA-UXJAStzEjggAOmlQ.jpeg)
+* [Le SEO](http://blog.kaliop.com/blog/2016/08/29/seo-referencement-naturel/)
+
 
 
 # CSS
