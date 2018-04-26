@@ -31,7 +31,7 @@
 
 ### Après-midi
 
-* Html / css : maquette
+* HTML / CSS : maquette
 
 ######
 # Vendredi
