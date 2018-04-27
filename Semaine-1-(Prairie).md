@@ -38,9 +38,8 @@
 
 ### Matin
 
-* Installation linux  
-* Installation de environnement de développement
+* HTML / CSS : maquette(suite)
 
 ### Après-midi
 
-* Exercices bash 
+* Exos
