@@ -2,6 +2,14 @@
 * [Comment fonctionne un ordinateur ?](https://lehollandaisvolant.net/tuto/computer/)
 * [Ordinateur tout un programme - C'est pas sorcier](https://www.youtube.com/watch?v=c96KP5jZVYk)
 
+# LINUX
+* [ Kit de survie Linux](http://www.commentcamarche.net/faq/8386-kit-de-survie-linux)
+* [Memento commandes linux](http://urfist.unistra.fr/uploads/media/command_memento_fr.pdf)
+* [Memento commandes Ubuntu](https://www2.ac-lyon.fr/wiki-dane/_media/memento_ubuntu_8.04.pdf)
+* [Linux commandes fondamentales](http://juliend.github.io/linux-cheatsheet/)
+* [La Cathédrale et le Bazar : Essai de Eric Raymond, ](https://framasoft.org/IMG/cathedrale-bazar.pdf)
+* [Memento Commandes Linux](http://overapi.com/linux)
+
 # HTML
 * [Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_HTML)
 * [Valider son Html (W3C)](https://validator.w3.org/#validate_by_input)
