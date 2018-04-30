@@ -7,7 +7,6 @@
 * [Memento commandes linux](http://urfist.unistra.fr/uploads/media/command_memento_fr.pdf)
 * [Memento commandes Ubuntu](https://www2.ac-lyon.fr/wiki-dane/_media/memento_ubuntu_8.04.pdf)
 * [Linux commandes fondamentales](http://juliend.github.io/linux-cheatsheet/)
-* [La Cathédrale et le Bazar : Essai de Eric Raymond, ](https://framasoft.org/IMG/cathedrale-bazar.pdf)
 * [Memento Commandes Linux](http://overapi.com/linux)
 
 # HTML
