@@ -2,10 +2,11 @@
 # Lundi
 
 ### Matin
-
+Dojo : Maquette 
 ####
 
 ### Après-midi
+Installation des ordinateurs
 
 ####
 
