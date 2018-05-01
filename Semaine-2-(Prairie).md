@@ -13,11 +13,11 @@ Installation des ordinateurs
 # Mardi
 
 ### Matin
-
+Férié
 ####
 
 ### Après-midi
-
+Férié
 ####
 
 # Mercredi
