@@ -7,7 +7,7 @@ Dojo : Maquette
 
 ### Après-midi
 * Installation des ordinateurs
-* Install linux 
+* Install linux en mode **Do it yourself**
 ####
 
 # Mardi
