@@ -6,8 +6,8 @@ Dojo : Maquette
 ####
 
 ### Après-midi
-Installation des ordinateurs
-
+* Installation des ordinateurs
+* Install linux 
 ####
 
 # Mardi
