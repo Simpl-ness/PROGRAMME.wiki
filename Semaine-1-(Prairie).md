@@ -43,3 +43,4 @@
 ### Après-midi
 
 * Exos
+* jeu Tamgram
