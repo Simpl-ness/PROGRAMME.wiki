@@ -25,7 +25,7 @@ Férié
 ### Matin
 * Inscription GitHub
 * Install Git
-* Formalisation des schémas sur logiciel libre au choix (draw.io / pencil)
+* Formalisation des schémas fonctionnels sur logiciel libre au choix (draw.io / pencil)
 ####
 
 ### Après-midi
