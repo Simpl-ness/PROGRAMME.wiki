@@ -25,11 +25,12 @@ Férié
 ### Matin
 * Inscription GitHub
 * Install Git
-* Formalisation des schémas sur logiciel libre (draw.io / pencil)
+* Formalisation des schémas sur logiciel libre au choix (draw.io / pencil)
 ####
 
 ### Après-midi
-
+* Auto-correction des schémas en présentation au rétro-pro par groupe
+* Maquette 2: styliser avec du CSS
 ####
 
 # Jeudi
