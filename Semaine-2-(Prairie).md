@@ -23,7 +23,9 @@ Férié
 # Mercredi
 
 ### Matin
-
+* Inscription GitHub
+* Install Git
+* Formalisation des schémas sur logiciel libre (draw.io / pencil)
 ####
 
 ### Après-midi
