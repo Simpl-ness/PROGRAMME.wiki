@@ -48,7 +48,7 @@ Férié
 
 **ETAPE 3**
 * Chaque groupe reprend son projet initial, en groupe programming: 
-programmation de la structure html ainsi que la feuille de style associée
+###programmation de la structure html ainsi que la feuille de style associée
 ####
 
 ### Après-midi
