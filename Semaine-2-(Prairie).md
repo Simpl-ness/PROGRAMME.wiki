@@ -53,6 +53,7 @@ Férié
 ### Après-midi
 * Présentation projet en groupe au retro-pro: les problèmes rencontrés et les solutions apportées ou possible à mettre en place
 * échange questions / réponses entre apprenants : - partage des nouveaux acquis
+* Maquette 2: travail sur la feuille de style
 ####
 
 # Vendredi
