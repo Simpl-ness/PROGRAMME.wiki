@@ -47,8 +47,7 @@ Férié
 * Analyse en groupe des projets et des modifications éventuelles à apporter
 
 **ETAPE 3**
-* Chaque groupe reprend son projet initial, en groupe programming: 
-###programmation de la structure html ainsi que la feuille de style associée
+* Chaque groupe reprend son projet initial, en groupe programming: programmation de la structure html ainsi que la feuille de style associée
 ####
 
 ### Après-midi
