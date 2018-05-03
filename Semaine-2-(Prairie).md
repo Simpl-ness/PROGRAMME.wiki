@@ -24,7 +24,7 @@ Férié
 
 ### Matin
 * Inscription GitHub
-* Install Git
+* Install Git en mode **Do It Yourself**
 * Formalisation des schémas fonctionnels sur logiciel libre au choix (draw.io / pencil)
 ####
 
@@ -51,7 +51,8 @@ Férié
 ####
 
 ### Après-midi
-
+* Présentation projet en groupe au retro-pro: les problèmes rencontrés et les solutions apportées ou possible à mettre en place
+* échange questions / réponses entre apprenants : - partage des nouveaux acquis
 ####
 
 # Vendredi
