@@ -40,7 +40,8 @@ Férié
 * maquettage papier en 3 groupes de 5 de l'intégration 2. (paper board, post-it, stylo)
 * restitution par groupe de l'analyse de la structure et de sa conception papier 
 * concertation générale sur la concordance avec la maquette à reproduire
-**ETAPE 2**
+
+#**ETAPE 2**
 * chaque groupe prend le projet d'un autre groupe:
 * insertion de notions html: pour chaque forme représentées déterminer la nature de l'élément HTML qui pourrait être utilisé (anticiper la stylisation CSS)
 * Analyse en groupe des projets et des modifications éventuelles à apporter
