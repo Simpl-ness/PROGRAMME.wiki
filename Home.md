@@ -1,9 +1,9 @@
 # Planning
 
-* [Semaine 1 (Prairie)](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-1-(Prairie))
-* [Semaine 2 (Prairie)](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-2-(Prairie))
-* [Semaine 3 (Prairie)](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-3-(Prairie))
+* [Semaine 17 (Prairie)](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-17-(Prairie))
+* [Semaine 18 (Prairie)](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-18-(Prairie))
+* [Semaine 19 (Prairie)](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-19-(Prairie))
 
 ######
-
-## [Ressources](https://github.com/Simpl-ness/PROGRAMME/wiki/Ressources)
+# Ressources
+* [Toutes les ressources de Simpl-ness](https://github.com/Simpl-ness/PROGRAMME/wiki/Ressources)
