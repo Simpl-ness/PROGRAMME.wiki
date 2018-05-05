@@ -60,8 +60,12 @@ Férié
 
 ### Matin
 
+* Html/Css de la maquette 2 en mode solo
+
 ####
 
 ### Après-midi
+
+* Optimisation du code en binôme
 
 ####
