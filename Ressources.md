@@ -30,5 +30,6 @@
 * [Css generator](https://webcode.tools/css-generator)
 * [Memento CSS](http://overapi.com/css)
 * [La Cascade : Un peu de tout sur CSS, HTML, SVG, JavaScript et le reste...](https://la-cascade.io/)
-* [Grid Layout](https://la-cascade.io/css-grid-layout-guide-complet/)
 * [Outil pour convertir une image en pur CSS](http://javier.xyz/img2css/)
+
+
