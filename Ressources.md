@@ -9,6 +9,21 @@
 * [Linux commandes fondamentales](http://juliend.github.io/linux-cheatsheet/)
 * [Memento Commandes Linux](http://overapi.com/linux)
 
+# GIT
+* [Installer GIT](https://doc.ubuntu-fr.org/git)
+* [GIT pour les nuls](http://yannesposito.com/Scratch/fr/blog/2009-11-12-Git-for-n00b/)
+* [GIT - Petit guide](http://rogerdudler.github.io/git-guide/index.fr.html)
+* [Try GIT (en anglais)](https://try.github.io/levels/1/challenges/1)
+* [Tuto clé SSH](https://github.com/wikicoda/PROGRAMME/wiki/Cl%C3%A9-SSH-GIT)
+* [Tuto Git travail collaboratif](http://coda-ales.fr/wp-content/uploads/2017/04/TravailcollaboratifavecGIT.pdf)
+* [Memento GIT](http://overapi.com/git)
+
+# Outils
+## Modéliser/Maquetter/Prototyper :
+* [Draw.io](https://www.draw.io/)
+* [Pencil (en anglais)](http://pencil.evolus.vn/)
+
+
 # HTML
 * [Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_HTML)
 * [Valider son Html (W3C)](https://validator.w3.org/#validate_by_input)
