@@ -24,14 +24,11 @@ Férié
 # Mercredi
 
 ### Matin
-* Inscription GitHub
-* Install Git en mode **Do It Yourself**
-* Formalisation des schémas fonctionnels sur logiciel libre au choix (draw.io / pencil)
+* 
 ####
 
 ### Après-midi
-* Auto-correction des schémas en présentation au rétro-pro par groupe
-* Maquette 2: styliser avec du CSS
+* 
 ####
 
 # Jeudi
