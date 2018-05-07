@@ -14,7 +14,7 @@
 * [GIT pour les nuls](http://yannesposito.com/Scratch/fr/blog/2009-11-12-Git-for-n00b/)
 * [GIT - Petit guide](http://rogerdudler.github.io/git-guide/index.fr.html)
 * [Try GIT (en anglais)](https://try.github.io/levels/1/challenges/1)
-* [Tuto clé SSH](https://github.com/wikicoda/PROGRAMME/wiki/Cl%C3%A9-SSH-GIT)
+* [Tuto clé SSH](https://github.com/Simpl-ness/PROGRAMME/wiki/Tuto-Cl%C3%A9-SSH)
 * [Tuto Git travail collaboratif](http://coda-ales.fr/wp-content/uploads/2017/04/TravailcollaboratifavecGIT.pdf)
 * [Memento GIT](http://overapi.com/git)
 
