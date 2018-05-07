@@ -9,7 +9,7 @@
 * [Linux commandes fondamentales](http://juliend.github.io/linux-cheatsheet/)
 * [Memento Commandes Linux](http://overapi.com/linux)
 * [Bash: Les bases de la programmation](http://www.quennec.fr/trucs-astuces/systèmes/gnulinux/programmation-shell-sous-gnulinux/les-bases-de-la-programmation-shell)
-* [Shells linux et Unix par la pratique](http://www.foo.be/cours/dess-20122013/b/Christophe_Blaess-Shells_Linux_et_Unix_par_la_pratique_-EYROLLE.pdf)
+* [Shells linux et Unix par la pratique](https://doc.lagout.org/operating%20system%20/linux/Shells%20Linux%20et%20Unix%20par%20la%20pratique.pdf)
 
 # GIT
 * [Installer GIT](https://doc.ubuntu-fr.org/git)
