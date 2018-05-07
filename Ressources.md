@@ -8,6 +8,8 @@
 * [Memento commandes Ubuntu](https://www2.ac-lyon.fr/wiki-dane/_media/memento_ubuntu_8.04.pdf)
 * [Linux commandes fondamentales](http://juliend.github.io/linux-cheatsheet/)
 * [Memento Commandes Linux](http://overapi.com/linux)
+* [Bash: Les bases de la programmation](http://www.quennec.fr/trucs-astuces/systèmes/gnulinux/programmation-shell-sous-gnulinux/les-bases-de-la-programmation-shell)
+* [Shell linux et Unix par la pratique](http://www.foo.be/cours/dess-20122013/b/Christophe_Blaess-Shells_Linux_et_Unix_par_la_pratique_-EYROLLES_(ï¿%C2%BDDITIONS)(2008).pdf)
 
 # GIT
 * [Installer GIT](https://doc.ubuntu-fr.org/git)
@@ -46,5 +48,4 @@
 * [Memento CSS](http://overapi.com/css)
 * [La Cascade : Un peu de tout sur CSS, HTML, SVG, JavaScript et le reste...](https://la-cascade.io/)
 * [Outil pour convertir une image en pur CSS](http://javier.xyz/img2css/)
-
 
