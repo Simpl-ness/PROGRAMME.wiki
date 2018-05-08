@@ -1,6 +1,7 @@
 # L'ordinateur
 * [Comment fonctionne un ordinateur ?](https://lehollandaisvolant.net/tuto/computer/)
 * [Ordinateur tout un programme - C'est pas sorcier](https://www.youtube.com/watch?v=c96KP5jZVYk)
+* [10 trucs que j’ignorais sur Internet et mon ordi (avant de m’y intéresser…)](https://framablog.org/2016/11/23/10-trucs-que-jignorais-sur-internet-et-mon-ordi-avant-de-my-interesser/)
 
 # LINUX
 * [ Kit de survie Linux](http://www.commentcamarche.net/faq/8386-kit-de-survie-linux)
