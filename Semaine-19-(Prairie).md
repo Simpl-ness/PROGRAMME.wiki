@@ -24,11 +24,12 @@ Férié
 # Mercredi
 
 ### Matin
-* 
+* Maquette Cv : HTML/CSS
 ####
 
 ### Après-midi
-* 
+* Intro Javascript
+* Exos Jasvascript
 ####
 
 # Jeudi
