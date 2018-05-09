@@ -28,7 +28,7 @@ Férié
 ####
 
 ### Après-midi
-* Intro Javascript
+* Introduction Javascript
 * Exos Jasvascript
 ####
 
