@@ -19,7 +19,7 @@
 * [Try GIT (en anglais)](https://try.github.io/levels/1/challenges/1)
 * [Tuto clé SSH](https://github.com/Simpl-ness/PROGRAMME/wiki/Tuto-Cl%C3%A9-SSH)
 * [Tuto Git travail collaboratif](http://coda-ales.fr/wp-content/uploads/2017/04/TravailcollaboratifavecGIT.pdf)
-* [Memento GIT](http://overapi.com/git)
+* [Memento GIT](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf)
 
 # Outils
 ## Modéliser/Maquetter/Prototyper :
