@@ -49,3 +49,9 @@
 * [Memento CSS](http://overapi.com/css)
 * [La Cascade : Un peu de tout sur CSS, HTML, SVG, JavaScript et le reste...](https://la-cascade.io/)
 * [Outil pour convertir une image en pur CSS](http://javier.xyz/img2css/)
+
+# Javascript
+* [Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_JavaScript)
+* [Les méthodes javascript](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Index_des_m%C3%A9thodes)
+
+
