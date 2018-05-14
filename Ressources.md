@@ -54,4 +54,8 @@
 * [Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_JavaScript)
 * [Les méthodes javascript](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Index_des_m%C3%A9thodes)
 
-
+# PHP
+* [Manuel PHP](https://secure.php.net/manual/fr/getting-started.php)
+* [Les bases php](http://www.apprendre-php.com/tutoriels/categorie-3-1-les-bases-du-langage-php.html)
+* [PHP : Le tutoriel pour grands débutants pressés](https://sylvie-vauthier.developpez.com/tutoriels/php/grand-debutant/)
+* [Apprendre le PHP pour les nuls](https://www.youtube.com/watch?v=-UFIFbD2-sw&list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
