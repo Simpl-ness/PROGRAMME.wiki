@@ -11,7 +11,7 @@ Installer l’environement de développement : LAMP
 ### Après-midi
 Exos PHP
 - Les variables 
-_ Les conditions 
+- Les conditions 
 - Les boucles
 ####
 
