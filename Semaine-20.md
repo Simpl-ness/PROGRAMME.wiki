@@ -2,10 +2,10 @@
 # Lundi
 
 ### Matin
-Comprendre internet
-Comprendre le réseau et les différents protocoles
-Comprendre les rôles client/serveur
-Installer l’environement de développement : LAMP
+- Comprendre internet
+- Comprendre le réseau et les différents protocoles
+- Comprendre les rôles client/serveur
+- Installer l’environement de développement : LAMP
 ####
 
 ### Après-midi
