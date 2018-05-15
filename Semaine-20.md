@@ -12,12 +12,16 @@
 Exos PHP
 - Les variables 
 - Les conditions 
-- Les boucles
+
 ####
 
 # Mardi
 
 ### Matin
+* Exos PHP
+- Les boucles
+- Les tableaux
+- Les fonctions
 
 ####
 
