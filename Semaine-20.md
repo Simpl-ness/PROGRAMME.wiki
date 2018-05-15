@@ -32,7 +32,7 @@ Revue de code Exos PHP
 # Mercredi
 
 ### Matin
-
+Exos Javascript
 ####
 
 ### Après-midi
