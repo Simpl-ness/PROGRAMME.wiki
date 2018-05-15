@@ -18,7 +18,7 @@ Exos PHP
 # Mardi
 
 ### Matin
-* Exos PHP
+Exos PHP
 - Les boucles
 - Les tableaux
 - Les fonctions
@@ -26,7 +26,7 @@ Exos PHP
 ####
 
 ### Après-midi
-
+Revue de code Exos PHP
 ####
 
 # Mercredi
