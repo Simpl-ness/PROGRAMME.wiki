@@ -26,41 +26,41 @@ Exos PHP
 ####
 
 ### Après-midi
-Revue de code Exos PHP
+* Revue de code Exos PHP
 ####
 
 # Mercredi
 
 ### Matin
-Exos Javascript
+* Exos Javascript
 ####
 
 ### Après-midi
-Exos Javascript
+* Exos Javascript
 ####
 
 # Jeudi
 
 ### Matin
 Exos Javascript
-Revue de code
+* Revue de code
 
 ####
 
 ### Après-midi
-Lancement projet Javascript : Gestionnaire de contact
+* Lancement projet Javascript : Gestionnaire de contact
 ####
 
 # Vendredi
 
 ### Matin
-Titre Pro : Arbre des compétences
-Veille techno Anglais
+* Titre Pro : Arbre des compétences
+* Veille techno Anglais
 ####
 
 ### Après-midi
-Légo scrum
-Nettoyage 
+* Légo scrum
+* Nettoyage 
 
 
 ####
