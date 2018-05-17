@@ -42,7 +42,7 @@ Exos PHP
 # Jeudi
 
 ### Matin
-Exos Javascript
+* Exos Javascript
 * Revue de code
 
 ####
