@@ -36,28 +36,31 @@ Exos Javascript
 ####
 
 ### Après-midi
-
+Exos Javascript
 ####
 
 # Jeudi
 
 ### Matin
+Exos Javascript
+Revue de code
 
 ####
 
 ### Après-midi
-
+Lancement projet Javascript : Gestionnaire de contact
 ####
 
 # Vendredi
 
 ### Matin
-
-
+Titre Pro : Arbre des compétences
+Veille techno Anglais
 ####
 
 ### Après-midi
-
+Légo scrum
+Nettoyage 
 
 
 ####
