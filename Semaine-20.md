@@ -48,7 +48,7 @@ Exos PHP
 ####
 
 ### Après-midi
-* Lancement projet Javascript : Gestionnaire de contact
+* Lancement projet Javascript : Gestionnaire de contacts
 ####
 
 # Vendredi
