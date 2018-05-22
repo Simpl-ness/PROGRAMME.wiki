@@ -29,7 +29,11 @@ Férié
 # Mercredi
 
 ### Matin
-
+* Veille techno en Anglais: 
+    - MOCK-UP & WIREFRAME, what's the difference? by Marine
+* Débrief sur le sujet de veille (par le groupe):
+    - Restituer les grandes lignes du sujet
+    - A défaut les points de compréhension
 ####
 
 ### Après-midi
@@ -37,7 +41,7 @@ Férié
 ####
 
 # Jeudi
-
+* Sujet de veille: les interfaces web du futur by Ugo
 ### Matin
 
 
