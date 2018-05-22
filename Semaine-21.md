@@ -1,9 +1,19 @@
 
 # Lundi
 
-### Matin
- 
+ ### Matin
+Férié
+
 ####
+
+### Après-midi
+Férié
+####
+
+
+# Mardi
+
+### Matin
 * Projet Javascript : Gestionnaire de contacts
 - Travail de l'interface
 - Travail sur les fonctionnalités
@@ -13,16 +23,6 @@
 
 ####
 
-# Mardi
-
-### Matin
-
-
-####
-
-### Après-midi
-
-####
 
 # Mercredi
 
