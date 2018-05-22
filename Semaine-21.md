@@ -15,8 +15,8 @@ Férié
 
 ### Matin
 * Projet Javascript : Gestionnaire de contacts
-- Travail de l'interface
-- Travail sur les fonctionnalités
+    - Travail de l'interface
+    - Travail sur les fonctionnalités
 
 ### Après-midi
 * Suite...
