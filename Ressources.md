@@ -57,7 +57,7 @@
 * [Memento Html DOM](http://overapi.com/html-dom)
 
 
-### Le stockage de données en local
+#### Le stockage de données en local
 * [LocalStorage : Utilisation de l'API de stockage web](https://developer.mozilla.org/fr/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API)
 
 
