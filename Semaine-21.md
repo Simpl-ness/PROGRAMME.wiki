@@ -14,7 +14,7 @@ Férié
 
 ### Matin
 Porteur de Projet:
-Guillaume ALEXANDRE, Professeur de Yoga, qui souhaite sur la base de son site developper une application mobile.
+- Guillaume ALEXANDRE, Professeur de Yoga, qui souhaite sur la base de son site developper une application mobile.
 ####
 * Projet Javascript : Gestionnaire de contacts
     - Travail de l'interface
