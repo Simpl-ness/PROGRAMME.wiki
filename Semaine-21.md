@@ -49,7 +49,7 @@ Férié
 * Sujet de veille: les interfaces web du futur by Ugo
 * Introduction à l'ergonomie: définition, illustration
 * Projet Ergonomie (compétence 1 - titre pro):
-     -  Objectif: Susciter l'envie de lire, au travers d'une interface intuitive à destination d'un public.
+     -  Objectif: Susciter l'envie de lire, par le biais d'une interface de bibliothèque intuitive, à destination d'un public jeune.
 
 ####
 
