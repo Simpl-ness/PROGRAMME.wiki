@@ -37,6 +37,9 @@ Férié
 ####
 
 ### Après-midi
+* Projet Javascript : Gestionnaire de contacts (...suite)
+    - Travail de l'interface
+    - Travail sur les fonctionnalités
 
 ####
 
@@ -44,6 +47,9 @@ Férié
 
 ### Matin
 * Sujet de veille: les interfaces web du futur by Ugo
+* Introduction à l'ergonomie: définition, illustration
+* Projet Ergonomie (compétence 1 - titre pro):
+     -  but: Par le biais d'une interface intuitive à destination d'un public jeune, les emmener vers la lecture.
 
 ####
 
