@@ -54,17 +54,19 @@ Férié
 ####
 
 ### Après-midi
-
+* Suite Projet Ergonomie
+* Possibilité de switcher sur le projet fil-rouge (Gestionnaire de contact)
 ####
 
 # Vendredi
 
 ### Matin
-
+* Projet fil-rouge: switch entre le front et le back
+* Projet Ergonomie: interface
 ####
 
 ### Après-midi
  
-
+* switch entre les deux projets
 
 ####
