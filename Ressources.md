@@ -27,6 +27,8 @@
 * [Draw.io](https://www.draw.io/)
 * [Pencil (en anglais)](http://pencil.evolus.vn/)
 * [Pingendo](https://pingendo.com/download.html)
+* [Figma](https://www.figma.com/)
+* [Mockups](https://moqups.com/)
 
 # HTML
 * [Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_HTML)
