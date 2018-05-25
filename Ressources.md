@@ -58,6 +58,8 @@
 * [Les méthodes javascript](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Index_des_m%C3%A9thodes)
 * [Memento Javascript](http://overapi.com/javascript)
 * [Memento Html DOM](http://overapi.com/html-dom)
+* [JavaScript Éloquent (la Bible js en français) 2015](https://fr.eloquentjavascript.net/contents.html)
+* [JavaScript Éloquent (la Bible js en anglais) 2018](http://eloquentjavascript.net/3rd_edition/Eloquent_JavaScript.pdf)
 
 
 #### Le stockage de données en local
