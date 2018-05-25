@@ -22,7 +22,8 @@
 * [Memento GIT](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf)
 
 # Outils
-## Modéliser/Maquetter/Prototyper :
+## Modéliser/Maquetter/Prototyper 
+* [Zoning, wireframe, maquettage, prototype… les meilleures pratiques ](https://blog.clever-age.com/fr/2010/06/18/maquettage-et-prototypage-le-tour-des-notions-et-des-outils/)
 * [Draw.io](https://www.draw.io/)
 * [Pencil (en anglais)](http://pencil.evolus.vn/)
 
