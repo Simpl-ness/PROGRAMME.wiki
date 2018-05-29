@@ -1,7 +1,7 @@
 # Lundi
 
  ### Matin
-* Revue de code projet gestionnaire
+* Revue de code : Projet gestionnaire de contacts
 ####
 
 ### Après-midi
@@ -25,11 +25,12 @@
 # Mercredi
 
 ### Matin
-
+Exos PHP
 ####
 
 ### Après-midi
-
+* Introduction aux frameworks CSS
+* Maquette CSS
 ####
 
 
