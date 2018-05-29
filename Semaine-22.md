@@ -1,22 +1,24 @@
 # Lundi
 
  ### Matin
-
+* Revue de code projet gestionnaire
 ####
 
 ### Après-midi
-
+* Introduction au localstorage
+- Exos localstorage
 ####
 
 
 # Mardi
 
 ### Matin
+* Exos localstorage
 
 ####
 
 ### Après-midi
-
+* PHP : Formulaires / GET-POST
 ####
 
 
