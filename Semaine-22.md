@@ -47,9 +47,9 @@
 # Vendredi
 
 ### Matin
-
+* Hackathon de Carcassonne 
 ####
 
 ### Après-midi
- 
+ * Hackathon de Carcassonne
 ####
