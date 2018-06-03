@@ -1,11 +1,13 @@
 # Lundi
 
  ### Matin
-
+* Bilan Hackathon
+* Révision Css
+* Ergonomie
 ####
 
 ### Après-midi
-
+* Projet bibliothèque (suite)
 ####
 
 
