@@ -9,6 +9,6 @@
 * [Semaine 23](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-23)
 
 ######
-![Ressources](https://www.univ-lille3.fr/visuels/2014/bibliotheques/recherche-federee.jpg)
+![Ressources](https://www.aefe-ien-madagascar.mg/IMG/arton346.jpg)
 # Ressources
 * [Toutes les ressources de Simpl-ness](https://github.com/Simpl-ness/PROGRAMME/wiki/Ressources)
