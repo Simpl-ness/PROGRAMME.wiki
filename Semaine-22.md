@@ -37,11 +37,11 @@ Exos PHP
 # Jeudi
 
 ### Matin
-
+* Maquette CSS
 ####
 
 ### Après-midi
-
+* Bilan maquette Css / Frameworks Css
 ####
 
 
