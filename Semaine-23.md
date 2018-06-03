@@ -2,8 +2,8 @@
 
  ### Matin
 * Bilan Hackathon
-* Révision Css
-* Ergonomie
+* Révisions CSS
+* Ergonomie (suite)
 ####
 
 ### Après-midi
