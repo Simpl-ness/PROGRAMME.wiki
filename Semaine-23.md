@@ -14,11 +14,13 @@
 # Mardi
 
 ### Matin
-
+* Ergonomie / notions 
+* Test du wireframe interactif du projet bibliothèque
 ####
 
 ### Après-midi
-
+* Javascript / Styliser en Js
+* Exos JS
 ####
 
 
