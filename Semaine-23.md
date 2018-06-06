@@ -27,11 +27,11 @@
 # Mercredi
 
 ### Matin
-
+* Exos Javascript
 ####
 
 ### Après-midi
-
+* Exos Javascript
 ####
 
 
