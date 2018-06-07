@@ -38,20 +38,20 @@
 # Jeudi
 
 ### Matin
-
+Exos Javascript
 ####
 
 ### Après-midi
-
+Exos Javascript
 ####
 
 
 # Vendredi
 
 ### Matin
-
+Exos Javascript
 ####
 
 ### Après-midi
- 
+ Exos Javascript
 ####
