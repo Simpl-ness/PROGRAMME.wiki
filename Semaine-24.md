@@ -13,7 +13,8 @@ Projet quiz /JS
 # Mardi
 
 ### Matin
-
+Veille techno in English
+Projection: Documentaire Ada LOVELACE (Culture tech)
 ####
 
 ### Après-midi
