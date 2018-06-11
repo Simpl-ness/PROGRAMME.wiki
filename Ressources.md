@@ -5,7 +5,7 @@
 
 # Objets connectés
 
-### Utiliser Javascript pour les objets connectés :
+#### Utiliser Javascript pour les objets connectés :
 * [Johnny-Five: The JavaScript Robotics & IoT Platform](http://johnny-five.io/)
 * [JerryScript & IoT.js : le Javascript pour l’IoT par Samsung](http://jerryscript.net/)
 
