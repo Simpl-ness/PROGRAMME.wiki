@@ -1,11 +1,11 @@
 # Lundi
 
  ### Matin
-
+Revue de code : Exos Javascript Serie
 ####
 
 ### Après-midi
-
+Introduction JSON / AJAX
 ####
 
 
