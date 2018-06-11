@@ -4,6 +4,8 @@
 * [10 trucs que j’ignorais sur Internet et mon ordi (avant de m’y intéresser…)](https://framablog.org/2016/11/23/10-trucs-que-jignorais-sur-internet-et-mon-ordi-avant-de-my-interesser/)
 
 # Objets connectés
+
+### Utiliser Javascript pour les objets connectés :
 * [Johnny-Five: The JavaScript Robotics & IoT Platform](http://johnny-five.io/)
 * [JerryScript & IoT.js : le Javascript pour l’IoT par Samsung](http://jerryscript.net/)
 
