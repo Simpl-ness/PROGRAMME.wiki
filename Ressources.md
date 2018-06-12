@@ -6,8 +6,10 @@
 # Objets connectés
 #### Arduino
 * [Introduction à Arduino](http://www-perso.unilim.fr/deneuville/docs/Info2PC/Cours4.pdf)
+* [Installer Arduino](https://doc.ubuntu-fr.org/arduino)
 #### Utiliser Javascript pour les objets connectés :
 * [Johnny-Five: The JavaScript Robotics & IoT Platform](http://johnny-five.io/)
+* [Installer Johnny-Five](https://www.pubnub.com/blog/2016-05-25-howcreate-a-smart-device-with-arduino-and-node-js-using-johnny-five/)
 * [JerryScript & IoT.js : le Javascript pour l’IoT par Samsung](http://jerryscript.net/)
 
 # LINUX
