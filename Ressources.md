@@ -10,6 +10,7 @@
 #### Utiliser Javascript pour les objets connectés :
 * [Johnny-Five: The JavaScript Robotics & IoT Platform](http://johnny-five.io/)
 * [Installer Johnny-Five](https://www.pubnub.com/blog/2016-05-25-howcreate-a-smart-device-with-arduino-and-node-js-using-johnny-five/)
+* [Javascript Robotics and Browser-based Arduino Control](http://www.instructables.com/id/Javascript-robotics-and-browser-based-Arduino-cont/)
 * [JerryScript & IoT.js : le Javascript pour l’IoT par Samsung](http://jerryscript.net/)
 
 # LINUX
