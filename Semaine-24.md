@@ -13,19 +13,20 @@ Projet quiz /JS
 # Mardi
 
 ### Matin
-* Veille techno in English
-* Projection: Documentaire Ada LOVELACE (Culture tech)
+Json /Ajax
 ####
 
 ### Après-midi
-
+Atelier Arduino 
+[Johnny-Five: The JavaScript Robotics & IoT Platform](http://johnny-five.io/)
 ####
 
 
 # Mercredi
 
 ### Matin
-
+* Veille techno in English
+* Projection: Documentaire Ada LOVELACE (Culture tech)
 ####
 
 ### Après-midi
