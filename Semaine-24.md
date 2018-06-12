@@ -13,7 +13,7 @@
 # Mardi
 
 ### Matin
-* Json /Ajax
+* Json / Ajax
 ####
 
 ### Après-midi
