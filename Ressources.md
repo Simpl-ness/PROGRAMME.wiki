@@ -48,8 +48,6 @@
 * [HTML5 Le Mega Memento (balises, attributs js, mobile, canvas, navigateurs) ](https://cdn-images-1.medium.com/max/2000/1*jqLVA-UXJAStzEjggAOmlQ.jpeg)
 * [Le SEO](http://blog.kaliop.com/blog/2016/08/29/seo-referencement-naturel/)
 
-
-
 # CSS
 * [Cours CSS](http://fr.learnlayout.com/toc.html)
 * [Les sélecteurs css](http://www.tuteurs.ens.fr/internet/web/html/css.html#s2)
