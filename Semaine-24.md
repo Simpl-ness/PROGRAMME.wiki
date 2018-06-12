@@ -17,8 +17,8 @@ Json /Ajax
 ####
 
 ### Après-midi
-Atelier Arduino 
-[Johnny-Five: The JavaScript Robotics & IoT Platform](http://johnny-five.io/)
+* Atelier Arduino 
+* [Johnny-Five: The JavaScript Robotics & IoT Platform](http://johnny-five.io/)
 ####
 
 
