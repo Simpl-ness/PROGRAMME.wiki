@@ -31,7 +31,7 @@
 ####
 
 ### Après-midi
-
+* Projet Quiz JS/AJAX/JSON (suite...)
 ####
 
 
