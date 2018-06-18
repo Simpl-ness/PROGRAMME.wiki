@@ -25,8 +25,9 @@
 # Mercredi
 
 ### Matin
-* Veille techno in English
-* Projection: Documentaire Ada LOVELACE (Culture tech)
+* Veille techno in English:
+  - AJAX (Mickael)
+  - JSON (Damien)
 ####
 
 ### Après-midi
@@ -37,7 +38,7 @@
 # Jeudi
 
 ### Matin
-
+* Projet Quiz JS/AJAX/JSON (suite...)
 ####
 
 ### Après-midi
@@ -48,9 +49,11 @@
 # Vendredi
 
 ### Matin
-
+* Préparation au Hackathon Semaine 25:
+  - Maquettage avec Framework: Objet connectés
 ####
 
 ### Après-midi
- 
+ * Maquettage avec Framework: Objet connectés (suite...)
+ * Atelier Arduino
 ####
