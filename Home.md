@@ -8,6 +8,7 @@
 * [Semaine 22](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-22)
 * [Semaine 23](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-23)
 * [Semaine 24](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-24)
+* [Semaine 25](https://github.com/Simpl-ness/PROGRAMME/wiki/Semaine-25)
 
 ######
 ![Ressources](https://www.aefe-ien-madagascar.mg/IMG/arton346.jpg)
