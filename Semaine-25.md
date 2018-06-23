@@ -22,14 +22,14 @@ SEANCE DE CREATIVITE : Afin de démarrer les projets dans une ambiance chaleureu
 ####
 
 ### Après-midi
-Hackathon suite
+Projets Hackathon suite
 ####
 
 
 # Mercredi
 
 ### Matin
-Hackathon suite
+Projets Hackathon suite
 ####
 
 ### Après-midi
