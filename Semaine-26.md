@@ -7,8 +7,8 @@
 ####
 
 ### Après-midi
-* Recensement point positif, "point négatif" => quels axes d'amélioration ?
-* Debrief et mise en relief des compétences couvertes ouverture sur la suite du programme de formation
+* Recensement points positifs, "points négatifs" => quels axes d'amélioration ?
+* Debrief et mise en relief des compétences couvertes et ouverture sur la suite du programme de formation
 ####
 
 
