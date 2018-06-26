@@ -1,23 +1,27 @@
 # Lundi
 
  ### Matin
-* Debrief hackathon 
+* Debrief hackathon
+* Présentation des projets par groupes
 
 ####
 
 ### Après-midi
-
+* Recensement point positif, "point négatif" => quels axes d'amélioration ?
+* Debrief et mise en relief des compétences couvertes ouverture sur la suite du programme de formation
 ####
 
 
 # Mardi
 
 ### Matin
-
+* Adaptation des projets Hackathon à l'ergonomie, au responsif
+* Installation de CORDOVA
 ####
 
 ### Après-midi
-
+* Installation Android Studio + Emulateur
+* Passer les projets Hackathon sur mobile!!
 ####
 
 
