@@ -2,7 +2,7 @@
 
  ### Matin
 * Debrief hackathon
-* Présentation des projets par groupes
+* Présentation des projets Hackathon par groupes pour auto-critique
 
 ####
 
